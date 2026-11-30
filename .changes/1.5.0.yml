@@ -3,12 +3,7 @@ pr_number: 44
 schema_data_changes:
   entries:
   - models:
-    - app_reporting__app_version_report
-    - app_reporting__country_report
-    - app_reporting__device_report
-    - app_reporting__os_version_report
-    - app_reporting__overview_report
-    - app_reporting__traffic_source_report
+    - All end models
     change_type: New field/model
     new: inferred_app_name
     is_breaking: false
