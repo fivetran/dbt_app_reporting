@@ -12,9 +12,13 @@ schema_data_changes:
     change_type: New field/model
     new: inferred_app_name
     is_breaking: false
-    notes: Adds `inferred_app_name` so you can filter Apple App Store and Google Play apps by a shared name. For Google Play, it's the text after the final period in `package_name`. For Apple App Store, it matches `app_name`. `app_name` is unchanged.
+    notes: Adds `inferred_app_name` so you can filter Apple App Store and Google Play
+      apps by a shared name. For Google Play, it's the text after the final period
+      in `package_name`. For Apple App Store, it matches `app_name`. `app_name` is
+      unchanged.
 dependencies:
 - package: fivetran/google_play
-  old_version: ">=1.4.0,<1.5.0"
-  new_version: ">=1.5.0,<1.6.0"
+  old_version: '>=1.4.0,<1.5.0'
+  new_version: '>=1.5.0,<1.6.0'
   description: Required for the new `inferred_app_name` column.
+date: '2026-11-30'
