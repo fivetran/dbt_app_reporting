@@ -1,3 +1,17 @@
+# dbt_app_reporting v1.5.0
+
+[PR #44](https://github.com/fivetran/dbt_app_reporting/pull/44) includes the following updates:
+
+## Schema/Data Change
+**1 total change • 0 possible breaking changes**
+
+| Data Model(s) | Change type | Old | New | Notes |
+| ------------- | ----------- | --- | --- | ----- |
+| All end models | New field/model |  | inferred_app_name | Adds `inferred_app_name` so you can filter Apple App Store and Google Play apps by a shared name. For Google Play, it's the text after the final period in `package_name`. For Apple App Store, it matches `app_name`. `app_name` is unchanged. |
+
+## Dependency Updates
+- Bumps `fivetran/google_play` from >=1.4.0,<1.5.0 to >=1.5.0,<1.6.0 — Required for the new `inferred_app_name` column.
+
 # dbt_app_reporting v1.4.0
 
 [PR #43](https://github.com/fivetran/dbt_app_reporting/pull/43) includes the following updates:
