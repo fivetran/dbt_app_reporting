@@ -4,5 +4,9 @@ packages:
   - git: https://github.com/fivetran/dbt_google_play.git
     revision: MagicBot/lake-compute-support
     warn-unpinned: false
-  - package: fivetran/apple_store
-    version: [">=1.4.0", "<1.5.0"]
+    
+  # - package: fivetran/apple_store
+  #   version: [">=1.4.0", "<1.5.0"]
+  - git: https://github.com/fivetran/dbt_apple_store.git
+    revision: MagicBot/lake-compute-support
+    warn-unpinned: false
